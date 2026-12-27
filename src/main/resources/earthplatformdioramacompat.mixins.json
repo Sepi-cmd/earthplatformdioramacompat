@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.sepi.earthdiorama.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CubicMapsMixin",
+    "GpuBakeCheckMixin",
+    "MapLevelMixin",
+    "MapSessionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

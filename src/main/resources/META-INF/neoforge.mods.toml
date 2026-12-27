@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "BSD-3-Clause"
+issueTrackerURL = "https://github.com/Sepi-cmd/earthplatformdioramacompat/issues"
+
+[[mods]]
+modId = "earthplatformdioramacompat"
+version = "1.0.0"
+displayName = "Earth Platform Diorama Compat"
+description = "Makes the Diorama map read terrain from Earth Platform's cubic cubes and keeps its GPU tile baker working."
+authors = "Sepi"
+displayURL = "https://github.com/Sepi-cmd/earthplatformdioramacompat"
+
+[[mixins]]
+config = "earthplatformdioramacompat.mixins.json"
+
+[[dependencies.earthplatformdioramacompat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.178,)"
+
+[[dependencies.earthplatformdioramacompat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+
+[[dependencies.earthplatformdioramacompat]]
+modId = "earthplatform"
+type = "required"
+versionRange = "[0.1.0-beta.99,0.2.0)"
+
+[[dependencies.earthplatformdioramacompat]]
+modId = "diorama"
+type = "required"
+versionRange = "[0.16.0,0.17.0)"
